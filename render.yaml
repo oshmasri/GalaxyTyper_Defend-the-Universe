@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: galaxy-typer
+    env: node
+    buildCommand: npm install
+    startCommand: node index.js # Change to 'npm start' or your specific start command
+    envVars:
+      - key: NODE_VERSION
+        value: ~18.0.0
