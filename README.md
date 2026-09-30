@@ -1,8 +1,5 @@
-# 🌌 GalaxyTyper: Defend the Universe 
+#  GalaxyTyper: Defend the Universe ...!
 
-A fast-paced cosmic space arcade typing shooter game clone inspired by **Z-Type**, built on the **MERN stack** (MongoDB, Express.js, React 19, Node.js) with HTML5 Canvas 2D and procedural Web Audio API.
-
----
 
 ## 🎮 Gameplay & Mechanics
 
@@ -32,32 +29,6 @@ A fast-paced cosmic space arcade typing shooter game clone inspired by **Z-Type*
 
 ---
 
-## 🚀 Quick Start
-
-### 1. Run Everything in One Command
-From `GalaxyTyper_Defend-the-Universe-main/`:
-```bash
-npm run dev
-```
-This boots both the **Express API** on `http://localhost:5000` and the **Vite Client** on `http://localhost:5173`.
-
-### 2. Run Independently
-
-**Start Backend Server:**
-```bash
-cd server
-npm start
-# Server runs on http://localhost:5000
-```
-
-**Start Frontend Client:**
-```bash
-cd client
-npm run dev
-# Client runs on http://localhost:5173
-```
-
----
 
 ## ⌨️ Controls
 
